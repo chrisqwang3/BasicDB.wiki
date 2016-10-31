@@ -8,3 +8,5 @@ empty slots created by deleting a record from the heap file:
 
 This task has two distinct parts: how to keep track of free space within a page and how to keep track of pages that have
 some free space.
+
+The idea here is that each tuple requires one additional bit of storage in the header. 
