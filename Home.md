@@ -9,3 +9,4 @@ Tuple class:
 Category class:
 I use the hashmap to keep track of the database table.
 
+HeapFileId: HashCode里的exception是干嘛
