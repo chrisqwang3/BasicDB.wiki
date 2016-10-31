@@ -6,3 +6,6 @@ Tuple class:
 1. how to store the field item corresponding to the structure of schema? I just use an array ?
 2. The Throw in toString() function
 
+Category class:
+I use the hashmap to keep track of the database table.
+
