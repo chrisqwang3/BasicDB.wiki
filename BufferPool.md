@@ -10,3 +10,6 @@ If not in buffer pool:
 3. reads the requested page into frame.
 4. Returns the** (main memory) **address of the frame containing the requested page to the requestor.
 
+
+The locking protocol ensures that each transaction obtains a shared or exclusive lock before requesting a page to read
+or modify.
