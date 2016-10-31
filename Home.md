@@ -2,5 +2,7 @@ Some Reference:
 
 http://stackoverflow.com/questions/26566641/what-does-it-mean-to-return-an-iterator-java
 
-Tuple class:how to store the field item corresponding to the structure of schema? I just use an array ?
+Tuple class:
+1. how to store the field item corresponding to the structure of schema? I just use an array ?
+2. The Throw in toString() function
 
