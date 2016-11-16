@@ -4,3 +4,4 @@ Query Plan find all - NP
 Pull at every node 
 Break into SELECT BLOCK 
 
+cross product to theta or other types of join on some predicate 
